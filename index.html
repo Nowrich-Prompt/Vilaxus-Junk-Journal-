@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Vilaxus | Printable Junk Journal Kits</title>
+<style>
+:root{--ink:#392f35;--muted:#74606a;--cream:#fff8f0;--paper:#fffdf9;--rose:#d9819c;--rose2:#f5d8e2;--lav:#c7b6ea;--blue:#cfe8f2;--gold:#c59d62;--shadow:0 18px 45px rgba(78,54,70,.14);--radius:26px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#ffe6ef 0 18%,transparent 32%),radial-gradient(circle at 80% 0,#eaf6fb 0 20%,transparent 36%),linear-gradient(180deg,#fff7f2,#f9f1ea 45%,#fffaf4);line-height:1.5}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:linear-gradient(90deg,rgba(80,55,40,.04) 1px,transparent 1px),linear-gradient(rgba(80,55,40,.035) 1px,transparent 1px);background-size:34px 34px}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,246,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(198,157,98,.24)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}.brand{font-size:24px;letter-spacing:.3em;font-weight:700}.links{display:flex;gap:22px;align-items:center;font-family:Arial,sans-serif;font-size:14px;color:#594650}.links a{opacity:.86}.links a:hover{opacity:1;color:#b66180}.menu{display:none;border:0;background:#fff;border-radius:14px;padding:10px 12px;box-shadow:var(--shadow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 20px;background:var(--ink);color:white;font-family:Arial,sans-serif;font-weight:700;cursor:pointer;box-shadow:0 12px 28px rgba(57,47,53,.18);transition:.2s}.btn:hover{transform:translateY(-2px);background:#5b4351}.btn.alt{background:#fff;color:var(--ink);border:1px solid rgba(198,157,98,.42);box-shadow:none}.btn.pink{background:linear-gradient(135deg,#d97796,#b98adb)}
+section{padding:76px 0}.hero{padding:86px 0 68px}.heroGrid{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(198,157,98,.38);background:rgba(255,255,255,.64);padding:8px 13px;border-radius:999px;color:#7b5361;font:700 13px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}.hero h1{font-size:clamp(44px,7vw,86px);line-height:.93;margin:22px 0 18px;letter-spacing:-.05em}.lead{font-size:20px;color:var(--muted);max-width:620px}.ctaRow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;max-width:570px}.stat{background:rgba(255,255,255,.66);border:1px solid rgba(198,157,98,.22);border-radius:18px;padding:14px}.stat b{display:block;font-size:22px}.stat span{font:13px Arial,sans-serif;color:var(--muted)}
+.mockup{position:relative;min-height:520px}.frame{position:absolute;border-radius:30px;background:var(--paper);padding:12px;box-shadow:var(--shadow);border:1px solid rgba(198,157,98,.26)}.frame img{width:100%;height:100%;object-fit:contain;border-radius:22px;background:#fffaf7}.f1{width:68%;height:72%;right:10%;top:0;z-index:3}.f2{width:46%;height:50%;left:0;bottom:3%;transform:rotate(-7deg);z-index:2}.f3{width:42%;height:46%;right:0;bottom:0;transform:rotate(5deg);z-index:1}.seal{position:absolute;left:38%;bottom:18%;z-index:4;background:#fff7e7;border:1px solid rgba(198,157,98,.5);border-radius:999px;padding:18px 22px;text-align:center;box-shadow:var(--shadow);font:700 13px Arial,sans-serif;color:#8b5b68}
+.title{max-width:760px;margin:0 auto 34px;text-align:center}.title h2{font-size:clamp(34px,5vw,58px);line-height:1;margin:0 0 12px;letter-spacing:-.035em}.title p{font-size:18px;color:var(--muted);margin:0}.introCards,.benefits,.steps,.trustGrid{display:grid;gap:18px}.introCards{grid-template-columns:repeat(3,1fr)}.softCard{background:rgba(255,255,255,.66);border:1px solid rgba(198,157,98,.22);border-radius:var(--radius);padding:24px;box-shadow:0 12px 30px rgba(90,58,74,.08)}.softCard h3{font-size:25px;margin:0 0 8px}.softCard p{margin:0;color:var(--muted);font-family:Arial,sans-serif}
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:24px}.tab{border:1px solid rgba(198,157,98,.32);background:#fffdf9;border-radius:999px;padding:10px 16px;cursor:pointer;font:700 14px Arial,sans-serif;color:#654c58}.tab.active{background:var(--ink);color:white;border-color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:rgba(255,255,255,.76);border:1px solid rgba(198,157,98,.25);border-radius:26px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.pic{height:250px;background:#fff9f4;padding:12px;cursor:pointer}.pic img{width:100%;height:100%;object-fit:contain;border-radius:18px}.product .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}.tag{align-self:flex-start;background:var(--rose2);color:#8b4d62;border-radius:999px;padding:5px 10px;font:700 12px Arial,sans-serif}.product h3{font-size:24px;line-height:1.05;margin:0}.product p{font-family:Arial,sans-serif;color:var(--muted);font-size:14px;margin:0}.mini{display:flex;gap:6px;flex-wrap:wrap}.mini span{font:700 11px Arial,sans-serif;border:1px solid rgba(198,157,98,.28);border-radius:999px;padding:5px 8px;background:#fff}
+.benefits{grid-template-columns:1fr 1fr 1fr}.icon{width:42px;height:42px;display:grid;place-items:center;background:linear-gradient(135deg,var(--rose2),var(--blue));border-radius:14px;margin-bottom:12px}.perfect{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.chip{padding:10px 14px;border-radius:999px;background:#fff;border:1px solid rgba(198,157,98,.28);font:700 14px Arial,sans-serif;color:#624b56}.steps{grid-template-columns:repeat(4,1fr);counter-reset:step}.step{position:relative}.step:before{counter-increment:step;content:counter(step);width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;font:700 14px Arial,sans-serif;margin-bottom:12px}.trustGrid{grid-template-columns:repeat(4,1fr)}
+.faq{max-width:850px;margin:auto}.qa{border-bottom:1px solid rgba(198,157,98,.28);background:rgba(255,255,255,.45)}.q{width:100%;text-align:left;background:transparent;border:0;padding:20px 8px;font:700 18px Georgia,serif;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between}.a{display:none;padding:0 8px 20px;color:var(--muted);font-family:Arial,sans-serif}.qa.open .a{display:block}.final{border-radius:36px;background:linear-gradient(135deg,rgba(255,232,240,.9),rgba(232,246,252,.9));padding:48px;text-align:center;border:1px solid rgba(198,157,98,.25);box-shadow:var(--shadow)}.final h2{font-size:clamp(34px,5vw,62px);line-height:1;margin:0 0 14px}.final p{max-width:720px;margin:0 auto 24px;color:var(--muted);font-size:18px}
+.modal{position:fixed;inset:0;background:rgba(40,28,36,.68);display:none;align-items:center;justify-content:center;padding:22px;z-index:90}.modal.open{display:flex}.modalBox{background:#fffaf4;border-radius:28px;max-width:920px;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:20px;box-shadow:0 30px 90px rgba(0,0,0,.28)}.modalImg{background:#fff;border-radius:20px;padding:10px}.modalImg img{width:100%;max-height:560px;object-fit:contain;border-radius:14px}.close{float:right;border:0;background:#f4e2dc;border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:22px}.modalText h3{font-size:38px;line-height:1;margin:34px 0 10px}.modalText p{font-family:Arial,sans-serif;color:var(--muted)}
+footer{padding:28px 0;text-align:center;color:var(--muted);font:14px Arial,sans-serif}
+@media(max-width:900px){.heroGrid,.modalBox{grid-template-columns:1fr}.mockup{min-height:420px}.grid{grid-template-columns:repeat(2,1fr)}.introCards,.benefits,.steps,.trustGrid{grid-template-columns:1fr 1fr}.links{position:absolute;left:4%;right:4%;top:64px;background:#fffaf4;border:1px solid rgba(198,157,98,.28);border-radius:20px;padding:16px;box-shadow:var(--shadow);display:none;flex-direction:column}.links.open{display:flex}.menu{display:block}.brand{font-size:18px}.stats{grid-template-columns:1fr}}
+@media(max-width:560px){section{padding:54px 0}.hero{padding-top:56px}.grid,.introCards,.benefits,.steps,.trustGrid{grid-template-columns:1fr}.pic{height:290px}.mockup{min-height:330px}.seal{left:18%;bottom:8%;padding:12px 16px}.final{padding:32px 20px}.hero h1{font-size:48px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">VILAXUS</a>
+    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="links" id="links">
+      <a href="#kits">Kits</a><a href="#inside">Inside</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+      <a class="btn pink" href="https://www.etsy.com/shop/Vilaxus" target="_blank" rel="noopener">Visit Etsy Shop</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroGrid">
+    <div>
+      <span class="eyebrow">Printable digital journal art</span>
+      <h1>Dreamy junk journal kits for magical handmade pages.</h1>
+      <p class="lead">Vilaxus creates pastel, story-rich printable collections for junk journals, scrapbooks, planners, collage art, card making, tags, pockets, and handmade paper crafts.</p>
+      <div class="ctaRow">
+        <a class="btn pink" href="https://www.etsy.com/shop/Vilaxus" target="_blank" rel="noopener">Shop Digital Kits</a>
+        <a class="btn alt" href="#kits">Preview Collections</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>150+</b><span>pages shown in kit previews</span></div>
+        <div class="stat"><b>300 DPI</b><span>print-ready listing quality</span></div>
+        <div class="stat"><b>8.5×11</b><span>US Letter printable format</span></div>
+      </div>
+    </div>
+    <div class="mockup" aria-label="Product previews">
+      <div class="frame f1"><img src="https://i.etsystatic.com/65775171/r/il/68261e/8099233645/il_794xN.8099233645_fwnq.jpg" alt="Alice Timekeeper junk journal kit preview"></div>
+      <div class="frame f2"><img src="https://i.etsystatic.com/65775171/r/il/92eace/8033966017/il_794xN.8033966017_cdfq.jpg" alt="Pink Seaside Girl junk journal kit preview"></div>
+      <div class="frame f3"><img src="https://i.etsystatic.com/65775171/r/il/2432b1/8040971091/il_794xN.8040971091_eswa.jpg" alt="Coastal Cowgirl Underwater junk journal kit preview"></div>
+      <div class="seal">Instant-access<br>creative assets</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <h2>Soft fantasy pages, ready for your next creative story.</h2>
+      <p>Built for makers who want beautiful printable artwork without starting every journal spread from scratch.</p>
+    </div>
+    <div class="introCards">
+      <article class="softCard"><h3>For paper crafters</h3><p>Use themed pages, pockets, cards, and labels to build layered journals, folios, envelopes, and keepsake spreads.</p></article>
+      <article class="softCard"><h3>For scrapbookers</h3><p>Match backgrounds, characters, quotes, and ephemera in one cohesive visual world for faster page styling.</p></article>
+      <article class="softCard"><h3>For printable buyers</h3><p>Purchase on Etsy, access the digital file instructions, then print at home or through a print shop.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="kits">
+  <div class="wrap">
+    <div class="title"><h2>Featured printable collections</h2><p>Filter by mood, open a larger preview, then continue to the Etsy listing.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-filter="all">All Kits</button>
+      <button class="tab" data-filter="wonderland">Wonderland</button>
+      <button class="tab" data-filter="coastal">Coastal</button>
+      <button class="tab" data-filter="galaxy">Galaxy</button>
+    </div>
+    <div class="grid" id="products"></div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="wrap">
+    <div class="title"><h2>What buyers can create with each kit</h2><p>Vilaxus kits are designed around coordinated printable pieces that work together across journal pages and paper projects.</p></div>
+    <div class="benefits">
+      <article class="softCard"><div class="icon">✦</div><h3>Journal pages</h3><p>Use full-page artwork as covers, dividers, writing pages, or statement spreads.</p></article>
+      <article class="softCard"><div class="icon">✂</div><h3>Ephemera pieces</h3><p>Add cut-apart details for layers, clusters, collage corners, tabs, and tuck spots.</p></article>
+      <article class="softCard"><div class="icon">♡</div><h3>Cards, tags & labels</h3><p>Decorate gifts, pockets, envelopes, planners, scrapbook layouts, and handmade folios.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title"><h2>Perfect for</h2><p>Creative projects that need a polished, whimsical, vintage-inspired paper style.</p></div>
+    <div class="perfect">
+      <span class="chip">Junk journals</span><span class="chip">Scrapbooking</span><span class="chip">Planner decoration</span><span class="chip">Collage sheets</span><span class="chip">Card making</span><span class="chip">Envelope crafts</span><span class="chip">Tags & labels</span><span class="chip">Handmade gifts</span>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="title"><h2>Simple digital delivery</h2><p>A clear path from Etsy listing to finished paper craft.</p></div>
+    <div class="steps">
+      <article class="softCard step"><h3>Choose a theme</h3><p>Pick a seaside, galaxy, underwater cowgirl, or wonderland-style collection.</p></article>
+      <article class="softCard step"><h3>Purchase on Etsy</h3><p>Checkout happens through the Vilaxus Etsy shop or individual listing page.</p></article>
+      <article class="softCard step"><h3>Open the PDF</h3><p>Listings describe a PDF file that leads buyers to the full product files.</p></article>
+      <article class="softCard step"><h3>Print and craft</h3><p>Use the pages at home or with a print shop for journals, cards, folios, and collage.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="trustGrid">
+      <article class="softCard"><h3>Digital only</h3><p>No physical item is shipped; the value is instant printable artwork.</p></article>
+      <article class="softCard"><h3>US Letter size</h3><p>Listings describe 8.5 × 11 inch printable pages.</p></article>
+      <article class="softCard"><h3>High-resolution</h3><p>Product details mention 300 DPI preparation.</p></article>
+      <article class="softCard"><h3>Etsy checkout</h3><p>Visitors complete purchase and file access through Etsy.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="title"><h2>Questions before you craft?</h2><p>Quick answers for buyers new to printable junk journal products.</p></div>
+    <div class="faq">
+      <div class="qa open"><button class="q">Are these physical journals?<span>+</span></button><div class="a">No. These are digital downloads. Buyers print the pages themselves or use a professional print shop.</div></div>
+      <div class="qa"><button class="q">What can I make with them?<span>+</span></button><div class="a">They are suited for junk journals, scrapbooks, collage sheets, planner decoration, card making, tags, labels, pockets, envelopes, and handmade gifts.</div></div>
+      <div class="qa"><button class="q">How do I receive the files?<span>+</span></button><div class="a">The Etsy listings describe a PDF download after purchase. Open the PDF to access the full product files through the included download link.</div></div>
+      <div class="qa"><button class="q">Can I resell the digital files?<span>+</span></button><div class="a">The listing terms say files may be used for personal projects and small handmade physical crafts, but they may not be resold, shared, copied, redistributed, or included in another digital download product.</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap final">
+    <h2>Bring a soft, magical paper world to your next journal.</h2>
+    <p>Browse Vilaxus on Etsy to choose a printable collection and start crafting layered, storybook-style pages with coordinated art, ephemera, backgrounds, cards, tags, and envelopes.</p>
+    <a class="btn pink" href="https://www.etsy.com/shop/Vilaxus" target="_blank" rel="noopener">Explore Vilaxus on Etsy</a>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modalBox">
+    <div class="modalImg"><img id="modalImg" alt=""></div>
+    <div class="modalText">
+      <button class="close" id="close" aria-label="Close preview">×</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="ctaRow"><a class="btn pink" id="modalLink" target="_blank" rel="noopener">View Kit on Etsy</a><button class="btn alt" id="close2">Back to page</button></div>
+    </div>
+  </div>
+</div>
+
+<footer>Vilaxus landing page concept for Etsy shop promotion.</footer>
+
+<script>
+const shop="https://www.etsy.com/shop/Vilaxus";
+const items=[
+{cat:"wonderland",title:"Alice Timekeeper",img:"https://i.etsystatic.com/65775171/r/il/68261e/8099233645/il_794xN.8099233645_fwnq.jpg",url:"https://www.etsy.com/listing/4509919566/surreal-alice-timekeeper-junk-journal",desc:"A pastel wonderland printable kit with clock motifs, storybook characters, tea-time details, tags, labels, ephemera, cards, pockets, envelopes, and scrapbook papers.",tags:["Pastel","Wonderland","150+ pages"]},
+{cat:"galaxy",title:"Galaxy Seaside",img:"https://i.etsystatic.com/65775171/r/il/231b2b/8057439959/il_794xN.8057439959_3zmo.jpg",url:"https://www.etsy.com/listing/4503479134/galaxy-seaside-junk-journal-kit",desc:"A dreamy space-beach collection with an astronaut girl, friendly robot, soft celestial ocean atmosphere, and printable pieces for journals and collage.",tags:["Galaxy","Seaside","Digital PDF"]},
+{cat:"coastal",title:"Coastal Cowgirl Underwater",img:"https://i.etsystatic.com/65775171/r/il/2432b1/8040971091/il_794xN.8040971091_eswa.jpg",url:"https://www.etsy.com/listing/4500829202/coastal-cowgirl-junk-journal-kit",desc:"A soft ocean-cowgirl printable kit blending pearls, shells, pastel western details, mermaid energy, ephemera, cards, labels, pockets, and pages.",tags:["Coastal","Cowgirl","300 DPI"]},
+{cat:"coastal",title:"Pink Seaside Girl",img:"https://i.etsystatic.com/65775171/r/il/92eace/8033966017/il_794xN.8033966017_cdfq.jpg",url:"https://www.etsy.com/listing/4499749991/pink-seaside-girl-junk-journal-kit",desc:"A dreamy pastel pink seaside kit for soft coastal junk journals, scrapbook pages, planner decoration, tags, labels, and vintage-style DIY paper projects.",tags:["Pink","Shabby chic","Printable"]}
+];
+const grid=document.getElementById("products");
+function card(x){return `<article class="product" data-cat="${x.cat}"><div class="pic" data-title="${x.title}"><img src="${x.img}" alt="${x.title} preview"></div><div class="body"><span class="tag">${x.cat}</span><h3>${x.title}</h3><p>${x.desc}</p><div class="mini">${x.tags.map(t=>`<span>${t}</span>`).join("")}</div><a class="btn alt" href="${x.url}" target="_blank" rel="noopener">View on Etsy</a></div></article>`}
+grid.innerHTML=items.map(card).join("");
+document.querySelectorAll(".tab").forEach(btn=>btn.onclick=()=>{document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));btn.classList.add("active");let f=btn.dataset.filter;document.querySelectorAll(".product").forEach(p=>p.style.display=(f==="all"||p.dataset.cat===f)?"flex":"none")});
+const modal=document.getElementById("modal"),mi=document.getElementById("modalImg"),mt=document.getElementById("modalTitle"),md=document.getElementById("modalDesc"),ml=document.getElementById("modalLink");
+grid.addEventListener("click",e=>{let p=e.target.closest(".pic");if(!p)return;let x=items.find(i=>i.title===p.dataset.title);mi.src=x.img;mi.alt=x.title+" large preview";mt.textContent=x.title;md.textContent=x.desc;ml.href=x.url;modal.classList.add("open");modal.setAttribute("aria-hidden","false")});
+function hide(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true")}
+document.getElementById("close").onclick=hide;document.getElementById("close2").onclick=hide;modal.onclick=e=>{if(e.target===modal)hide()};
+document.querySelectorAll(".q").forEach(q=>q.onclick=()=>q.parentElement.classList.toggle("open"));
+document.getElementById("menuBtn").onclick=()=>document.getElementById("links").classList.toggle("open");
+document.querySelectorAll("#links a").forEach(a=>a.addEventListener("click",()=>document.getElementById("links").classList.remove("open")));
+</script>
+</body>
+</html>
